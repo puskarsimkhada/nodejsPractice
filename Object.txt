@@ -1,0 +1,1 @@
+{"name":"Puskar","gender":"male","email":"puskarsimkhada4554@gmail.com","password":"kkkkk"}
